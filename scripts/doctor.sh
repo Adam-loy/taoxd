@@ -20,7 +20,7 @@ check qemu-aarch64   qemu-aarch64-static --version
 check gdb            gdb --version
 check nasm           nasm --version
 check python3        python3 --version
-check pwntools       python3 -c "import pwn; print('pwntools', pwn.__version__)"
+check pwntools       python3 -c "import importlib.metadata; print('pwntools', importlib.metadata.version('pwntools'))"
 check ROPgadget      ROPgadget --version
 check ropper         ropper --version
 check one_gadget     one_gadget --version
